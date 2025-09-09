@@ -1,0 +1,9 @@
+### Criar uma nova tarefa
+POST http://localhost:8080/tarefas
+Content-Type: application/json
+
+{
+    "nome": "PEDRO HENRIQUE SOUZA NEVES - RU: 4756103",
+    "dataEntrega": "08/09/2025",
+    "responsavel": "Pedro Henrique Souza Neves"
+}NEM
